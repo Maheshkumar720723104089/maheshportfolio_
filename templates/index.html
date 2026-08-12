@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Maheshkumar K — Full Stack Developer</title>
+<meta name="description" content="Portfolio of Maheshkumar K, an aspiring full stack developer." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="Maheshkumar K — home">MK</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HOME / HERO ============ -->
+<header class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">// aspiring full stack developer</p>
+      <h1 class="hero-name">Maheshkumar&nbsp;K</h1>
+      <p class="hero-tagline">I build things that live on the web — from the
+        database up to the pixel.</p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+
+      <div class="hero-meta">
+        <a href="mailto:maheshkumarmakeshkumar777@gmail.com">maheshkumarmakeshkumar777@gmail.com</a>
+        <span class="meta-sep">/</span>
+        <a href="tel:+919361880242">+91 93618 80242</a>
+      </div>
+    </div>
+
+    <div class="hero-terminal" aria-hidden="true">
+      <div class="terminal-bar">
+        <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+        <span class="terminal-title">whoami.sh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> <span class="cmd">whoami</span></p>
+        <p class="out" id="typeOut"></p>
+        <p class="cursor-line"><span class="prompt">$</span> <span class="blink">▌</span></p>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="section-eyebrow">01 · About</p>
+    <h2 class="section-title">Learning by building, one project at a time.</h2>
+
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>
+          I'm Maheshkumar K, an aspiring full stack developer who enjoys
+          taking an idea from a blank file to something people can actually
+          click through. I like working across the stack — shaping the
+          interface someone sees, and the logic and data underneath that
+          make it work.
+        </p>
+        <p>
+          Right now I'm focused on strengthening my grip on backend systems
+          and databases, while continuing to build practical, real-world
+          projects like the two featured below.
+        </p>
+      </div>
+
+      <div class="about-stats glass">
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label">Featured Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Tools &amp; Technologies</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Hands-on Learning</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="section-inner">
+    <p class="section-eyebrow">02 · Skills</p>
+    <h2 class="section-title">Tools I reach for.</h2>
+
+    <div class="skills-columns">
+      <div class="skill-group glass">
+        <h3>Languages &amp; Web</h3>
+        <ul class="chip-list">
+          <li class="chip">HTML5</li>
+          <li class="chip">CSS3</li>
+          <li class="chip">JavaScript</li>
+          <li class="chip">Python</li>
+          <li class="chip">Java</li>
+        </ul>
+      </div>
+
+      <div class="skill-group glass">
+        <h3>Backend &amp; Data</h3>
+        <ul class="chip-list">
+          <li class="chip">Flask</li>
+          <li class="chip">SQL</li>
+          <li class="chip">SQLite</li>
+          <li class="chip">MongoDB (basics)</li>
+        </ul>
+      </div>
+
+      <div class="skill-group glass">
+        <h3>Tools &amp; Practices</h3>
+        <ul class="chip-list">
+          <li class="chip">VS Code</li>
+          <li class="chip">Problem Solving</li>
+          <li class="chip">Communication</li>
+          <li class="chip">Teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="section-eyebrow">03 · Projects</p>
+    <h2 class="section-title">Featured work.</h2>
+    <p class="section-sub">Click a project to see the full breakdown —
+      problem, approach, and output.</p>
+
+    <div class="project-grid" id="projectGrid">
+      <!-- injected by script.js from /api/projects -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="section-inner">
+    <p class="section-eyebrow">04 · Contact</p>
+    <h2 class="section-title">Let's work together.</h2>
+    <p class="section-sub">Have an opportunity or a question? Send a message
+      — it's stored and I'll get back to you directly.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info glass">
+        <div class="info-row">
+          <span class="info-label">Email</span>
+          <a href="mailto:maheshkumarmakeshkumar777@gmail.com">maheshkumarmakeshkumar777@gmail.com</a>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Phone</span>
+          <a href="tel:+919361880242">+91 93618 80242</a>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Status</span>
+          <span class="status-pill"><span class="status-dot"></span>Open to internships</span>
+        </div>
+      </div>
+
+      <form class="contact-form glass" id="contactForm" novalidate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" id="cf-name" required placeholder="Your name" />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" id="cf-email" required placeholder="you@example.com" />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" id="cf-message" rows="5" required placeholder="Tell me a bit about the opportunity or question…"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary" id="cf-submit">Send Message</button>
+        <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Designed &amp; built by Maheshkumar K.</p>
+</footer>
+
+<!-- ============ PROJECT DETAIL MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+
+    <div class="modal-scroll">
+      <p class="modal-eyebrow" id="modalEyebrow">Project Deep Dive</p>
+      <h3 class="modal-title" id="modalTitle"></h3>
+
+      <div class="modal-block">
+        <h4>Overview</h4>
+        <p id="modalDesc"></p>
+      </div>
+
+      <div class="modal-block">
+        <h4>Technology Used</h4>
+        <ul class="tech-detail-list" id="modalTechDetails"></ul>
+      </div>
+
+      <div class="modal-block" id="modalModulesBlock">
+        <h4>Modules Used</h4>
+        <p class="modal-institution" id="modalInstitution"></p>
+        <ul class="feature-list" id="modalModules"></ul>
+      </div>
+
+      <a href="#" class="btn btn-primary btn-block" id="modalCertBtn" target="_blank" rel="noopener">
+        View Certificate
+      </a>
+
+      <div class="modal-block">
+        <h4>Output Screenshot</h4>
+        <div class="modal-screenshot" id="modalScreenshot"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
